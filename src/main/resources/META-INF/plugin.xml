@@ -1,0 +1,17 @@
+<idea-plugin>
+    <id>pl.avatec.chromabrackets</id>
+    <name>Chroma Brackets</name>
+    <vendor url="https://avatec.pl">AVATEC</vendor>
+    <description><![CDATA[
+        Lightweight, fast, and free bracket and brace depth colorizer for PhpStorm.<br/>
+        Highlights nested <code>()</code>, <code>[]</code>, and <code>{}</code> pairs by depth to improve code readability.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <applicationListeners>
+        <listener
+            class="pl.avatec.chromabrackets.ChromaBracketListener"
+            topic="com.intellij.openapi.editor.event.EditorFactoryListener" />
+    </applicationListeners>
+</idea-plugin>
