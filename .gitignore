@@ -1,0 +1,42 @@
+# IntelliJ IDEA
+.idea/
+*.iws
+*.ipr
+*.iml
+*.project
+*.idea
+*.settings
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.swn
+*.sublime-project
+*.sublime-workspace
+*.sublime-session
+*.sublime-build
+*.sublime-commands
+*.sublime-keymap
+*.sublime-menu
+*.sublime-phonetic
+*.sublime-phonetic-words
+*.sublime-phonetic-words-override
+*.sublime-phonetic-words-override-override
+*.sublime-phonetic-words-override-override-override
+*.sublime-phonetic-words-override-override-override-override
+*.sublime-phonetic-words-override-override-override-override-override
+*.sub
+
+# Kotlin
+.kotlin/
+
+# Gradle
+.gradle/
+build/
+.gradle/
+.gradle.properties
+.gradle/dependency-cache
+.gradle/daemon
+.gradle/kotlin
+.gradle/idea
